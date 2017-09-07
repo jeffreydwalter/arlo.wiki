@@ -1,6 +1,5 @@
-# TOC
-## [Wiki Home](https://github.com/jeffreydwalter/arlo/wiki)
 ## Helpful Pages
+### [Wiki Home](https://github.com/jeffreydwalter/arlo/wiki)
 * [Source Code](https://github.com/jeffreydwalter/arlo)
 * [Releases](https://github.com/jeffreydwalter/arlo/releases)
 * [Latest Release](https://github.com/jeffreydwalter/arlo/releases/latest)
