@@ -1,3 +1,3 @@
 # Helpful Pages
 ## How Tos
-[Arming/Disarming A Camera](https://github.com/jeffreydwalter/arlo/wiki/How-To:-Arming-Disarming-a-camera)
+[Arming/Disarming Camera](https://github.com/jeffreydwalter/arlo/wiki/How-To:-Arming-Disarming-a-camera)
