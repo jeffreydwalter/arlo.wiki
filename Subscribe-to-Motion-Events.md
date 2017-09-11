@@ -7,7 +7,8 @@ PASSWORD = 'supersecretpassword'
 
 try:
 
-    # Instantiating the Arlo object automatically calls Login(), which returns an oAuth token that gets cached.
+    # Instantiating the Arlo object automatically calls Login(),
+    # which returns an oAuth token that gets cached.
     # Subsequent successful calls to login will update the oAuth token.
     arlo = Arlo(USERNAME, PASSWORD)
     # At this point you're logged into Arlo.
@@ -24,7 +25,8 @@ try:
 	#print(event)
 	#print(arlo)
 
-    # Subscribe to motion events. This method blocks until the event stream is closed. (You can close the event stream in the callback if you no longer want to listen for events.)
+    # Subscribe to motion events. This method blocks until the event stream is closed.
+    # (You can close the event stream in the callback if you no longer want to listen for events.)
     arlo.SubscribeToMotionEvents(basestation, callback)
 except Exception as e:
     print(e)
@@ -39,7 +41,8 @@ PASSWORD = 'supersecretpassword'
 
 try:
 
-    # Instantiating the Arlo object automatically calls Login(), which returns an oAuth token that gets cached.
+    # Instantiating the Arlo object automatically calls Login(),
+    # which returns an oAuth token that gets cached.
     # Subsequent successful calls to login will update the oAuth token.
     arlo = Arlo(USERNAME, PASSWORD)
     # At this point you're logged into Arlo.
@@ -58,7 +61,8 @@ try:
 	#print(event)
 	#print(arlo)
 
-    # Subscribe to motion events. This method blocks until the event stream is closed. (You can close the event stream in the callback if you no longer want to listen for events.)
+    # Subscribe to motion events. This method blocks until the event stream is closed.
+    # (You can close the event stream in the callback if you no longer want to listen for events.)
     arlo.SubscribeToMotionEvents(basestation_id, xcloud_id, callback)
 except Exception as e:
     print(e)
