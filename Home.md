@@ -7,7 +7,7 @@ This project started out as a personal project that I hacked together over a wee
 As an open-source project, this library has gotten more usage than I had anticipated, which is awesome! :) As such, the current goal of this project is to take things beyond a hobbyist project.
 
 My personal goals for the project are as follows:
-* Expose as much (all) of the Arlo API as possible in an easy to use, understand, and maintain way as possible.
+* Expose as much (all) of the Arlo API as possible in an easy to use, understand, and maintain package.
 * Refactor the library to conform to [PEP 8](https://www.python.org/dev/peps/pep-0008/)
 * Write unit tests
 * Bring people into the project to help with these goals. :)
