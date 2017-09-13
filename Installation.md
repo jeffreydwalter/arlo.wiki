@@ -4,7 +4,8 @@ To install this library do the following:
 # Clone the git repository.
 $ git clone https://github.com/jeffreydwalter/arlo.git
 
-# Run the make command from the arlo repository directory to download and install all the dependencies.
+# Run the make command from the arlo repository
+# directory to download and install all the dependencies.
 $ cd arlo
 $ make
 ```
