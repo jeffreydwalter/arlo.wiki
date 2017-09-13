@@ -4,6 +4,11 @@
 
 This project started out as a personal project that I hacked together over a weekend because there weren't any libraries for interacting with my Arlo cameras and I was tired of manually deleting the recordings and wasn't about to pay Netgear for a subscription after forking over $$$$ for the camera system.
 
+>This library is basically a wrapper around the Arlo API used by their web app (and mobile app).
+This library lets you do almost everything you can do from the web app UI.
+>
+>It works by connecting to the Arlo server through their API. With this library, you can download/delete videos (which are stored in aws), start/stop recordings, take snapshots, arm/disarm cameras, manage camera/basestation settings, manage account information, etc. Basically, anything you can do from the web app UI.
+
 As an open-source project, this library has gotten more usage than I had anticipated, which is awesome! :) As such, the current goal of this project is to take things beyond a hobbyist project.
 
 My personal goals for the project are as follows:
