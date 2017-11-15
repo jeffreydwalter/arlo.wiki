@@ -18,7 +18,7 @@ try:
     basestations = arlo.GetDevices('basestation')
 
     # Define a callback function that will get called once for each motion event.
-    def callback(arlo, basestations[0], event):
+    def callback(arlo, basestation, event):
         # Here you will have access to self, the basestation JSON object, and the event schema.
         print("motion event detected!")
         #print(basestation)
@@ -27,7 +27,7 @@ try:
 
     # Subscribe to motion events. This method blocks until the event stream is closed.
     # (You can close the event stream in the callback if you no longer want to listen for events.)
-    arlo.SubscribeToMotionEvents(basestation, callback)
+    arlo.SubscribeToMotionEvents(basestations[0], callback)
 except Exception as e:
     print(e)
 ```
