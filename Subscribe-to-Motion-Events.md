@@ -34,7 +34,7 @@ except Exception as e:
 
 [0.9 release](https://github.com/jeffreydwalter/arlo/tree/0.9)
 ```python
-from Arlo.Arlo import Arlo
+from Arlo import Arlo
 
 USERNAME = 'user@example.com'
 PASSWORD = 'supersecretpassword'
