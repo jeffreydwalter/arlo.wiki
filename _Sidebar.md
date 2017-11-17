@@ -1,6 +1,7 @@
 ## Helpful Pages
 ### [Wiki Home](https://github.com/jeffreydwalter/arlo/wiki)
 * [Source Code](https://github.com/jeffreydwalter/arlo)
+* [API Documenation](https://github.com/jeffreydwalter/arlo/wiki/API-Documenation)
 * [Releases](https://github.com/jeffreydwalter/arlo/releases)
 * [Latest Release](https://github.com/jeffreydwalter/arlo/releases/latest)
 ### [Installation](https://github.com/jeffreydwalter/arlo/wiki/Installation)
