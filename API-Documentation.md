@@ -24,8 +24,8 @@
 * GetLocations(self)
 * Geofencing(location_id, active=True)
 * GetDevices(device_type=None)
-   ** device_type == camera, basestation, arloq, arloqs
-   ** Call GetDevices() to get the list of all your devices to see which device types you have.
+   > device_type == camera, basestation, arloq, arloqs
+   > Call GetDevices() to get the list of all your devices to see which device types you have.
 * GetLibraryMetaData(from_date, to_date)
 * UpdateProfile(first_name, last_name)
 * UpdatePassword(password)
