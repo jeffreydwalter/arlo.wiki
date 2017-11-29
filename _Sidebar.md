@@ -4,7 +4,8 @@
 * [API Documentation](https://github.com/jeffreydwalter/arlo/wiki/API-Documentation)
 * [Releases](https://github.com/jeffreydwalter/arlo/releases)
 * [Latest Release](https://github.com/jeffreydwalter/arlo/releases/latest)
-### [Installation](https://github.com/jeffreydwalter/arlo/wiki/Installation)
+* [Installation](https://github.com/jeffreydwalter/arlo/wiki/Installation)
+
 ### Code Examples
 * [Arming/Disarming Camera](https://github.com/jeffreydwalter/arlo/wiki/Arming-and-Disarming-Camera)
 * [Downloading/Deleting Recordings](https://github.com/jeffreydwalter/arlo/wiki/Downloading-and-Deleting-Recordings)
