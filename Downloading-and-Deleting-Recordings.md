@@ -1,7 +1,8 @@
 [master](https://github.com/jeffreydwalter/arlo)
 ```python
-from datetime import timedelta, date
 from Arlo import Arlo
+
+from datetime import timedelta, date
 import datetime
 import sys
 
