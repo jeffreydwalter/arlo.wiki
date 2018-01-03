@@ -11,6 +11,7 @@
 * SirenOff(basestation)
 * Arm(basestation)
 * Disarm(basestation)
+* AdjustBrightness(basestation, camera, brightness=0)
 * Calendar(basestation, active=True)
 * CustomMode(basestation, mode) 
 * DeleteMode(basestation, mode) 
