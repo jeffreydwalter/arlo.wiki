@@ -7,6 +7,7 @@
 * [Installation](https://github.com/jeffreydwalter/arlo/wiki/Installation)
 
 ### Code Examples
+* [Adjusting Camera Brightness (Live View)](https://github.com/jeffreydwalter/arlo/wiki/Adjusting-Camera-Brightness-(Live-View))
 * [Arming/Disarming Camera](https://github.com/jeffreydwalter/arlo/wiki/Arming-and-Disarming-Camera)
 * [Downloading/Deleting Recordings](https://github.com/jeffreydwalter/arlo/wiki/Downloading-and-Deleting-Recordings)
 * [Recording Videos/Taking Snapshots](https://github.com/jeffreydwalter/arlo/wiki/Record-Video-and-Taking-Snapshots)
