@@ -110,6 +110,64 @@ except Exception as e:
     }
 ```
 
+## arlo go (VML4030) - camera with integrated basestation
+```
+    {
+        "connectivity": {
+            "activeNetwork": "lte",
+            "apn": "VZWINTERNET",
+            "carrierFw": "Verizon",
+            "connected": true,
+            "fwVersion": "ARLO.FX.0.6.5.4.VZ.007",
+            "iccid": "XXXXXXXXXXXXXXXXXXXX",
+            "imei": "XXXXXXXXXXXXXXX",
+            "msisdn": "XXXXXXXXXX",
+            "networkMode": "lteOnly",
+            "networkName": "VZW",
+            "rfBand": 4,
+            "roaming": false,
+            "roamingAllowed": false,
+            "signalStrength": "2",
+            "type": "lte",
+            "wwanIpAddr": "XXX.XXX.XXX.XXX"
+        },
+        "criticalBatteryState": false,
+        "dateCreated": 1503897553666,
+        "deviceId": "XXXXXXXXXXXXX",
+        "deviceName": "",
+        "deviceType": "camera",
+        "displayOrder": 1,
+        "interfaceSchemaVer": "4",
+        "interfaceVersion": "i000",
+        "lastImageUploaded": "true",
+        "lastModified": 1515006846922,
+        "mediaObjectCount": 0,
+        "modelId": "VML4030",
+        "owner": {
+            "firstName": "",
+            "lastName": "",
+            "ownerId": "XXXXXX-XXX-XXXXXXXX"
+        },
+        "parentId": "XXXXXXXXXXXXX",
+        "permissionsFilePath": "https://vzs3-prod-common.s3.amazonaws.com/static/resources/permissions/VML4030/VML4030_i002_permissions.json",
+        "permissionsSchemaVer": "i002",
+        "permissionsVerison": "002",
+        "presignedFullFrameSnapshotUrl": "",
+        "presignedLastImageUrl": "",
+        "presignedSnapshotUrl": "",
+        "properties": {
+            "hwVersion": "H6",
+            "modelId": "VML4030",
+            "olsonTimeZone": "America/Los_Angeles"
+        },
+        "state": "provisioned",
+        "uniqueId": "XXXXXX-XXX-XXXXXXXX_XXXXXXXXXXXXX",
+        "userId": "XXXXXX-XXX-XXXXXXXX",
+        "userRole": "ADMIN",
+        "xCloudId": "XXXXX-XXXX-XXX-XXXXXXX"
+    }
+```
+
 ## arloq
 
 ## ...
