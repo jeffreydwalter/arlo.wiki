@@ -2,6 +2,7 @@
 ### [Wiki Home](https://github.com/jeffreydwalter/arlo/wiki)
 * [Source Code](https://github.com/jeffreydwalter/arlo)
 * [API Documentation](https://github.com/jeffreydwalter/arlo/wiki/API-Documentation)
+* [Arlo Hardware Schemas](https://github.com/jeffreydwalter/arlo/wiki/Arlo-Hardware-Schemas)
 * [Releases](https://github.com/jeffreydwalter/arlo/releases)
 * [Latest Release](https://github.com/jeffreydwalter/arlo/releases/latest)
 * [Installation](https://github.com/jeffreydwalter/arlo/wiki/Installation)
