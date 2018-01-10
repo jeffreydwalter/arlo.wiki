@@ -2,7 +2,7 @@
 This page exists to capture all of the schemas returned by the devices API for all of the various Arlo cameras and basestations. If you happen to have a device that's not documented here, please add the output of the GetDevices() call for that device. Do obscure any personally identifiable data before contributing the schema.
 
 Here's a little helper script to get your device schemas with all sensitive data obscured already:
-```
+```python
 from Arlo import Arlo
 
 import json
