@@ -169,5 +169,39 @@ except Exception as e:
 ```
 
 ## arloq
-
-## ...
+```
+{
+        "cvrEnabled": false, 
+        "dateCreated": 1488066733952, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "arloq", 
+        "displayOrder": 1, 
+        "firmwareVersion": "1.8.3.2_16305", 
+        "interfaceSchemaVer": "1", 
+        "interfaceVersion": "i000", 
+        "lastImageUploaded": "true", 
+        "lastModified": 1517063955409, 
+        "mediaObjectCount": 9, 
+        "modelId": "VMC3040", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXXXXXXX-XXX-XXXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "properties": {
+            "hwVersion": "6", 
+            "modelId": "VMC3040", 
+            "olsonTimeZone": "America/New_York"
+        },
+        "state": "provisioned", 
+        "uniqueId": "XXXXXXXX-XXX-XXXXXXX_XXXXXXXXXXXXX", 
+        "userId": "XXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXXXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
