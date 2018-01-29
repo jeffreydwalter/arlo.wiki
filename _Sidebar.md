@@ -1,5 +1,6 @@
 ## Helpful Pages
 ### [Wiki Home](https://github.com/jeffreydwalter/arlo/wiki)
+* [Issue Guidelines and Policies](https://github.com/jeffreydwalter/arlo/wiki/Issue-Guidelines-and-Policies)
 * [Source Code](https://github.com/jeffreydwalter/arlo)
 * [API Documentation](https://github.com/jeffreydwalter/arlo/wiki/API-Documentation)
 * [Arlo Hardware Schemas](https://github.com/jeffreydwalter/arlo/wiki/Arlo-Hardware-Schemas)
