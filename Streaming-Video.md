@@ -19,6 +19,13 @@ try:
     # This will return an array which includes all of the canera's associated metadata.
     cameras = arlo.GetDevices('camera')
 
+    # Get the list of devices and filter on device type to only get the basestation.
+    # This will return an array which includes all of the basestation's associated metadata.
+    basestations = arlo.GetDevices('basestation')
+
+    # Open the event stream to act as a keep-alive for our stream.
+    arlo.Subscribe(basestations[0])
+
     # Send the command to start the stream and return the stream url.
     url = arlo.StartStream(cameras[0])
 
