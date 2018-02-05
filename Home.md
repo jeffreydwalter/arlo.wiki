@@ -17,4 +17,4 @@ My personal goals for the project are as follows:
 * Write unit tests
 * Bring people into the project to help with these goals. :)
 
-I'm still basically a one man show, but would be really happy to have "official" regular contributors to the project. If you're interested, please shoot me an email at jeffreydwalter at gmail.
+I'm still basically a one man show, but would be really happy to have "official" regular contributors to the project. If you're interested, please shoot me an email at jeffreydwalter at gmail or take a look at our [Help Wanted](https://github.com/jeffreydwalter/arlo/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) section.
