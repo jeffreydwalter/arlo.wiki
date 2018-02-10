@@ -22,7 +22,7 @@ try:
         # Tells the Arlo basestation to trigger a snapshot on the given camera.
         # This snapshot is not instantaneous, so this method waits for the response and returns the url
         # for the snapshot, which is stored on the Amazon AWS servers. 
-        snapshot_url = arlo.TriggerFullFrameSnapshot(basestation, camera)
+        snapshot_url = arlo.TriggerFullFrameSnapshot(basestations[0], cameras[0])
         
         # This method requests the snapshot for the given url and writes the image data to the location specified.
         # In this case, to the current directory as a file named "snapshot.jpg"
