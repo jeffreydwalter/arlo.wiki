@@ -27,7 +27,7 @@ try:
     arlo.Subscribe(basestations[0])
 
     # Send the command to start the stream and return the stream url.
-    url = arlo.StartStream(cameras[0])
+    url = arlo.StartStream(basestations[0], cameras[0])
 
     # Record the stream to a file named 'test.mp4'.
     # **Requires ffmpeg 3.4 or greater.**
