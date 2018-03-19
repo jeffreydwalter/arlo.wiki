@@ -12,8 +12,8 @@ try:
     # At this point you're logged into Arlo.
 
     # Get the list of devices and filter on device type to only get the basestation.
-	# This will return an array which includes all of the basestation's associated metadata.
-	basestations = arlo.GetDevices('basestation')
+    # This will return an array which includes all of the basestation's associated metadata.
+    basestations = arlo.GetDevices('basestation')
     
     # Get the list of devices and filter on device type to only get the cameras.
     # This will return an array of cameras, including all of the cameras' associated metadata.
