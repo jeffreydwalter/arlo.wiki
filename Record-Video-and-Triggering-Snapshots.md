@@ -20,7 +20,7 @@ try:
     cameras = arlo.GetDevices('camera')
 
     # Starting recording with a camera.
-    arlo.StartRecording(cameras[0]);
+    arlo.StartRecording(basestations[0], cameras[0]);
 
     # Wait for 4 seconds while the camera records. (There are probably better ways to do this, but you get the idea.)
     time.sleep(4)
