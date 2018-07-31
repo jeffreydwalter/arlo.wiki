@@ -1,5 +1,7 @@
 > Formal docs to come. (Feel free to contribute!)
 
+## NOTE: If you are using an Arlo Go or Arlo Baby camera, they don't have a basestation, they ARE the basestation (and the camera). So, in that case, you should pass the camera object for both the basestation and camera arguments in any of the methods that require a basestation.
+
 # Methods available to call
 * Login(username, password)
 * Logout()
