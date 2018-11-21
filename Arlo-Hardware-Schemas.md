@@ -110,6 +110,45 @@ except Exception as e:
     }
 ```
 
+## camera (Model VMC4030P)
+```
+    {
+        "arloMobilePlan": false, 
+        "cvrEnabled": false, 
+        "dateCreated": 1529414976584, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "camera", 
+        "displayOrder": 2, 
+        "firmwareVersion": "1.125.11.3_26229", 
+        "interfaceSchemaVer": "1", 
+        "interfaceVersion": "i002", 
+        "lastImageUploaded": "true", 
+        "lastModified": 1542493434825, 
+        "mediaObjectCount": 21, 
+        "modelId": "VMC4030P", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "properties": {
+            "hwVersion": "H3", 
+            "modelId": "VMC4030P", 
+            "olsonTimeZone": "Europe/Amsterdam"
+        }, 
+        "state": "provisioned", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
 ## arlo go (Model VML4030) - camera with integrated basestation
 ```
     {
