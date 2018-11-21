@@ -146,7 +146,7 @@ except Exception as e:
     }
 ```
 
-## camera (Model VMC3030)
+## camera (Model VMC3030) - first generation arlo camera
 ```
     {
         "dateCreated": 1463975729379, 
@@ -183,7 +183,7 @@ except Exception as e:
     }
 ```
 
-## camera (Model VMC4030P)
+## camera (Model VMC4030P) - arlo pro 2 camera
 ```
     {
         "arloMobilePlan": false, 
@@ -280,7 +280,7 @@ except Exception as e:
     }
 ```
 
-## arloq (Model VMC3040)
+## arloq (Model VMC3040) - arlo Q wired camera
 ```
     {
         "cvrEnabled": false, 
@@ -318,45 +318,7 @@ except Exception as e:
     }
 ```
 
-## lights (Model AL1101)
-```
-    {
-        "arloMobilePlan": false, 
-        "dateCreated": 1541614084727, 
-        "deviceId": "XXXXXXXXXXXXX", 
-        "deviceName": "", 
-        "deviceType": "lights", 
-        "displayOrder": 5, 
-        "firmwareVersion": "3.2.51", 
-        "interfaceSchemaVer": "2", 
-        "interfaceVersion": "i004", 
-        "lastImageUploaded": "false", 
-        "lastModified": 1542493434826, 
-        "mediaObjectCount": 0, 
-        "modelId": "AL1101", 
-        "owner": {
-            "firstName": "", 
-            "lastName": "", 
-            "ownerId": "XXX-XXXXXX"
-        }, 
-        "parentId": "XXXXXXXXXXXXX", 
-        "presignedFullFrameSnapshotUrl": "", 
-        "presignedLastImageUrl": "", 
-        "presignedSnapshotUrl": "", 
-        "properties": {
-            "hwVersion": "4", 
-            "modelId": "AL1101", 
-            "olsonTimeZone": null
-        }, 
-        "state": "provisioned", 
-        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX", 
-        "userId": "XXXXXXX-XXX-XXXXXXXX", 
-        "userRole": "ADMIN", 
-        "xCloudId": "XXXX-XXXX-XXX-XXXXXXXX"
-    }
-```
-
-## arlobridge (Model ABB1000)
+## arlobridge (Model ABB1000) - arlo wifi-bridge for arlo lights.
 ``` 
     {
         "arloMobilePlan": false, 
@@ -396,6 +358,44 @@ except Exception as e:
         }, 
         "state": "provisioned", 
         "timeZone": "Europe/Amsterdam", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
+## lights (Model AL1101) - add-on smart home security light
+```
+    {
+        "arloMobilePlan": false, 
+        "dateCreated": 1541614084727, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "lights", 
+        "displayOrder": 5, 
+        "firmwareVersion": "3.2.51", 
+        "interfaceSchemaVer": "2", 
+        "interfaceVersion": "i004", 
+        "lastImageUploaded": "false", 
+        "lastModified": 1542493434826, 
+        "mediaObjectCount": 0, 
+        "modelId": "AL1101", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "properties": {
+            "hwVersion": "4", 
+            "modelId": "AL1101", 
+            "olsonTimeZone": null
+        }, 
+        "state": "provisioned", 
         "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX", 
         "userId": "XXXXXXX-XXX-XXXXXXXX", 
         "userRole": "ADMIN", 
