@@ -38,7 +38,7 @@ except Exception as e:
 ```
 
 # Device Types
-## basestation
+## basestation (Model VMB3010)
 ```
     {
         "dateCreated": 1463982313601, 
@@ -73,7 +73,7 @@ except Exception as e:
     } 
 ```
 
-## camera
+## camera (Model VMC3030)
 ```
     {
         "dateCreated": 1463975729379, 
@@ -110,7 +110,7 @@ except Exception as e:
     }
 ```
 
-## arlo go (VML4030) - camera with integrated basestation
+## arlo go (Model VML4030) - camera with integrated basestation
 ```
     {
         "connectivity": {
@@ -168,9 +168,9 @@ except Exception as e:
     }
 ```
 
-## arloq
+## arloq (Model VMC3040)
 ```
-{
+    {
         "cvrEnabled": false, 
         "dateCreated": 1488066733952, 
         "deviceId": "XXXXXXXXXXXXX", 
@@ -203,5 +203,117 @@ except Exception as e:
         "userId": "XXXX-XXX-XXXXXXXX", 
         "userRole": "ADMIN", 
         "xCloudId": "XXXXXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
+## lights (Model AL1101)
+```
+    {
+        "arloMobilePlan": false, 
+        "dateCreated": 1541614084727, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "lights", 
+        "displayOrder": 5, 
+        "firmwareVersion": "3.2.51", 
+        "interfaceSchemaVer": "2", 
+        "interfaceVersion": "i004", 
+        "lastImageUploaded": "false", 
+        "lastModified": 1542493434826, 
+        "mediaObjectCount": 0, 
+        "modelId": "AL1101", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "properties": {
+            "hwVersion": "4", 
+            "modelId": "AL1101", 
+            "olsonTimeZone": null
+        }, 
+        "state": "provisioned", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXX-XXXX-XXX-XXXXXXXX"
+    }
+## arlobridge (Model ABB1000)
+``` 
+    {
+        "arloMobilePlan": false, 
+        "automationRevision": 12, 
+        "certAvailable": true, 
+        "connectivity": {
+            "connected": true, 
+            "mepStatus": "unknown", 
+            "signalStrength": "4", 
+            "type": "wifi"
+        }, 
+        "dateCreated": 1541613738719, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "arlobridge", 
+        "displayOrder": 6, 
+        "firmwareVersion": "2.0.1.0_233_142", 
+        "interfaceSchemaVer": "2", 
+        "interfaceVersion": "i005", 
+        "lastModified": 1542493434857, 
+        "mediaObjectCount": 0, 
+        "migrateActivityZone": false, 
+        "modelId": "ABB1000", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "properties": {
+            "hwVersion": "ABB1000r1.0", 
+            "modelId": "ABB1000", 
+            "olsonTimeZone": "Europe/Amsterdam"
+        }, 
+        "state": "provisioned", 
+        "timeZone": "Europe/Amsterdam", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
+## siren (Model VMB4000)
+```
+    {
+        "arloMobilePlan": false, 
+        "dateCreated": 1528092106796, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "siren", 
+        "displayOrder": 1, 
+        "lastModified": 1542493434825, 
+        "mediaObjectCount": 0, 
+        "modelId": "VMB4000-siren", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "state": "provisioned", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX#X", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
     }
 ```
