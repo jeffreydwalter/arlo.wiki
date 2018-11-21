@@ -242,6 +242,8 @@ except Exception as e:
         "userRole": "ADMIN", 
         "xCloudId": "XXXX-XXXX-XXX-XXXXXXXX"
     }
+```
+
 ## arlobridge (Model ABB1000)
 ``` 
     {
