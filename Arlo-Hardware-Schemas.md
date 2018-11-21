@@ -73,6 +73,50 @@ except Exception as e:
     } 
 ```
 
+## basestation (Model VMB4000)
+```
+    {
+        "arloMobilePlan": false, 
+        "automationRevision": 206, 
+        "connectivity": {
+            "connected": true, 
+            "mepStatus": "unknown", 
+            "type": "ethernet"
+        }, 
+        "dateCreated": 1528092106834, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "basestation", 
+        "displayOrder": 2, 
+        "firmwareVersion": "1.12.0.0_27099", 
+        "interfaceSchemaVer": "8", 
+        "interfaceVersion": "i007", 
+        "lastModified": 1542493434859, 
+        "mediaObjectCount": 0, 
+        "migrateActivityZone": false, 
+        "modelId": "VMB4000", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "properties": {
+            "hwVersion": "VMB4000r3", 
+            "modelId": "VMB4000", 
+            "olsonTimeZone": "Europe/Amsterdam"
+        }, 
+        "state": "provisioned", 
+        "timeZone": "Europe/Amsterdam", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
 ## camera (Model VMC3030)
 ```
     {
