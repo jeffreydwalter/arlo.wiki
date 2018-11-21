@@ -117,6 +117,35 @@ except Exception as e:
     }
 ```
 
+## siren (Model VMB4000-siren)
+```
+    {
+        "arloMobilePlan": false, 
+        "dateCreated": 1528092106796, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "siren", 
+        "displayOrder": 1, 
+        "lastModified": 1542493434825, 
+        "mediaObjectCount": 0, 
+        "modelId": "VMB4000-siren", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "state": "provisioned", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX#X", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
 ## camera (Model VMC3030)
 ```
     {
@@ -371,34 +400,5 @@ except Exception as e:
         "userId": "XXXXXXX-XXX-XXXXXXXX", 
         "userRole": "ADMIN", 
         "xCloudId": "XXXX-XXXX-XXX-XXXXXXXX"
-    }
-```
-
-## siren (Model VMB4000)
-```
-    {
-        "arloMobilePlan": false, 
-        "dateCreated": 1528092106796, 
-        "deviceId": "XXXXXXXXXXXXX", 
-        "deviceName": "", 
-        "deviceType": "siren", 
-        "displayOrder": 1, 
-        "lastModified": 1542493434825, 
-        "mediaObjectCount": 0, 
-        "modelId": "VMB4000-siren", 
-        "owner": {
-            "firstName": "", 
-            "lastName": "", 
-            "ownerId": "XXX-XXXXXX"
-        }, 
-        "parentId": "XXXXXXXXXXXXX", 
-        "presignedFullFrameSnapshotUrl": "", 
-        "presignedLastImageUrl": "", 
-        "presignedSnapshotUrl": "", 
-        "state": "provisioned", 
-        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX#X", 
-        "userId": "XXXXXXX-XXX-XXXXXXXX", 
-        "userRole": "ADMIN", 
-        "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
     }
 ```
