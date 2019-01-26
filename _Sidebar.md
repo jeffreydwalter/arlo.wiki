@@ -10,7 +10,7 @@
 
 ### Code Examples
 * [Adjusting Camera Brightness](https://github.com/jeffreydwalter/arlo/wiki/Adjusting-Camera-Brightness-(Live-View))
-* [Arming/Disarming Camera](https://github.com/jeffreydwalter/arlo/wiki/Arming-and-Disarming-Camera)
+* [Changing Basestation Modes (Armed, Disarmed, Schedule, etc.)](https://github.com/jeffreydwalter/arlo/wiki/Changing-Basestation-Modes-(Armed,-Disarmed,-Schedule,-etc.))
 * [Downloading/Deleting Recordings](https://github.com/jeffreydwalter/arlo/wiki/Downloading-and-Deleting-Recordings)
 * [Recording Videos/Triggering Snapshots](https://github.com/jeffreydwalter/arlo/wiki/Record-Video-and-Triggering-Snapshots)
 * [Streaming Video](https://github.com/jeffreydwalter/arlo/wiki/Streaming-Video)
