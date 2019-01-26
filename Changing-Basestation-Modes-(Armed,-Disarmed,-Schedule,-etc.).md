@@ -22,7 +22,7 @@ try:
 	# arlo.Disarm(basestations[0])
         # Or
         # Change Mode to Schedule.
-        arlo.CustomMode(basestations[0], mode=None, schedules=['schedules.1']) # 'schedules.1' is the id of my default schedule."
+        # arlo.CustomMode(basestations[0], mode=None, schedules=['schedules.1']) # 'schedules.1' is the id of my default schedule."
 
 except Exception as e:
     print(e)
