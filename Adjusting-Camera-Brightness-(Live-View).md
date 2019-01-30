@@ -1,6 +1,6 @@
 [master](https://github.com/jeffreydwalter/arlo)
 ```python
-from Arlo import Arlo
+from arlo import Arlo
 
 USERNAME = 'user@example.com'
 PASSWORD = 'supersecretpassword'

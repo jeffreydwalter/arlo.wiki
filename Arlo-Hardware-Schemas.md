@@ -3,7 +3,7 @@ This page exists to capture all of the schemas returned by the devices API for a
 
 Here's a little helper script to get your device schemas with all sensitive data obscured already:
 ```python
-from Arlo import Arlo
+from arlo import Arlo
 
 import json
 import re

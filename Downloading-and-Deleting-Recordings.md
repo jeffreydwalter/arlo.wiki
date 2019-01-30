@@ -1,6 +1,6 @@
 [master](https://github.com/jeffreydwalter/arlo)
 ```python
-from Arlo import Arlo
+from arlo import Arlo
 
 from datetime import timedelta, date
 import datetime
@@ -59,7 +59,7 @@ except Exception as e:
 [0.9 release](https://github.com/jeffreydwalter/arlo/tree/0.9)
 ```python
 from datetime import timedelta, date
-from Arlo import Arlo
+from arlo import Arlo
 import datetime
 import sys
 

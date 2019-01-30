@@ -1,6 +1,6 @@
 [master](https://github.com/jeffreydwalter/arlo)
 ```python
-from Arlo import Arlo
+from arlo import Arlo
 
 from subprocess import call
 
