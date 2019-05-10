@@ -222,6 +222,43 @@ except Exception as e:
     }
 ```
 
+## camera (Model ABC1000) - arlo baby camera
+```
+    {
+        "arloMobilePlan": false,
+        "criticalBatteryState": false,
+        "cvrEnabled": false,
+        "dateCreated": 1557435781502,
+        "deviceId": "XXXXXXXXXXXXX",
+        "deviceName": "",
+        "deviceType": "camera",
+        "displayOrder": 1,
+        "firmwareVersion": "1.9.3.0_791",
+        "interfaceSchemaVer": "3",
+        "interfaceVersion": "i003",
+        "lastImageUploaded": "true",
+        "lastModified": 1557509647704,
+        "mediaObjectCount": 0,
+        "migrateActivityZone": false,
+        "modelId": "ABC1000",
+        "owner": {
+            "firstName": "",
+            "lastName": "",
+            "ownerId": "XXXX-XXX-XXXXXXXX"
+        },
+        "parentId": "XXXXXXXXXXXXX",
+        "presignedFullFrameSnapshotUrl": "",
+        "presignedLastImageUrl": "",
+        "presignedSnapshotUrl": "",
+        "state": "provisioned",
+        "tempUnit": "C",
+        "uniqueId": "XXXX-XXX-XXXXXXXX_XXXXXXXXXXXXX",
+        "userId": "XXXX-XXX-XXXXXXXX",
+        "userRole": "OWNER",
+        "xCloudId": "XXXX-XXXX-XXX-XXXXXXXXX"
+    }
+```
+
 ## arlo go (Model VML4030) - camera with integrated basestation
 ```
     {
