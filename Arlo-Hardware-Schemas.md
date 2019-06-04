@@ -117,32 +117,48 @@ except Exception as e:
     }
 ```
 
-## siren (Model VMB4000-siren)
+## basestation (Model VMB5000) - arlo ultra basestation
 ```
-    {
-        "arloMobilePlan": false, 
-        "dateCreated": 1528092106796, 
-        "deviceId": "XXXXXXXXXXXXX", 
-        "deviceName": "", 
-        "deviceType": "siren", 
-        "displayOrder": 1, 
-        "lastModified": 1542493434825, 
-        "mediaObjectCount": 0, 
-        "modelId": "VMB4000-siren", 
-        "owner": {
-            "firstName": "", 
-            "lastName": "", 
-            "ownerId": "XXX-XXXXXX"
-        }, 
-        "parentId": "XXXXXXXXXXXXX", 
-        "presignedFullFrameSnapshotUrl": "", 
-        "presignedLastImageUrl": "", 
-        "presignedSnapshotUrl": "", 
-        "state": "provisioned", 
-        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX#X", 
-        "userId": "XXXXXXX-XXX-XXXXXXXX", 
-        "userRole": "ADMIN", 
-        "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
+   {  
+       "arloMobilePlan":false,
+       "automationRevision":8,
+       "certAvailable":true,
+       "connectivity":{  
+           "connected":true,
+           "mepStatus":"unknown",
+           "type":"ethernet"
+       },
+       "cvrEnabled":false,
+       "dateCreated":1557449742169,
+       "deviceId":"XXXXXXXXXXXXX",
+       "deviceName":"",
+       "deviceType":"basestation",
+       "displayOrder":2,
+       "firmwareVersion":"1.12.2.0_33535",
+       "interfaceSchemaVer":"2",
+       "interfaceVersion":"i003",
+       "lastModified":1559598284154,
+       "mediaObjectCount":0,
+       "migrateActivityZone":false,
+       "modelId":"VMB5000",
+       "owner":{  
+           "firstName":"",
+           "lastName":"",
+           "ownerId":"XXXXXXXX-XXX-XXXXXXXX"
+       },
+       "presignedFullFrameSnapshotUrl":"",
+       "presignedLastImageUrl":"",
+       "presignedSnapshotUrl":"",
+       "properties":{  
+           "hwVersion":"VMB5000r4",
+           "modelId":"VMB5000",
+           "olsonTimeZone":"Pacific/Auckland"
+       },
+       "state":"provisioned",
+       "uniqueId":"XXXXXXXX-XXX-XXXXXXXX_XXXXXXXXXXXXX",
+       "userId":"XXXXXXXX-XXX-XXXXXXXX",
+       "userRole":"OWNER",
+       "xCloudId":"XXXXXXX-XXXX-XXX-XXXXXXXXX"
     }
 ```
 
@@ -219,6 +235,45 @@ except Exception as e:
         "userId": "XXXXXXX-XXX-XXXXXXXX", 
         "userRole": "ADMIN", 
         "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
+## camera (Model VMC5040) - arlo ultra camera
+    {
+        "arloMobilePlan":false,
+        "cvrEnabled":false,
+        "dateCreated":1557461691246,
+        "deviceId":"XXXXXXXXXXXXX",
+        "deviceName":"",
+        "deviceType":"camera",
+        "displayOrder":1,
+        "firmwareVersion":"1.060.33.9_33004",
+        "interfaceSchemaVer":"1",
+        "interfaceVersion":"i005",
+        "lastImageUploaded":"true",
+        "lastModified":1559598284154,
+        "mediaObjectCount":0,
+        "migrateActivityZone":false,
+        "modelId":"VMC5040",
+        "owner":{
+            "firstName":"",
+            "lastName":"",
+            "ownerId":"XXXXXXXX-XXX-XXXXXXXX"
+        },
+        "parentId":"XXXXXXXXXXXXX",
+        "presignedFullFrameSnapshotUrl":"",
+        "presignedLastImageUrl":"",
+        "presignedSnapshotUrl":"",
+        "properties":{
+            "hwVersion":"H6",
+            "modelId":"VMC5040",
+            "olsonTimeZone":"Pacific/Auckland"
+        },
+        "state":"provisioned",
+        "uniqueId":"XXXXXXXX-XXX-XXXXXXXX_XXXXXXXXXXXXX",
+        "userId":"XXXXXXXX-XXX-XXXXXXXX",
+        "userRole":"OWNER",
+        "xCloudId":"XXXXXXX-XXXX-XXX-XXXXXXXXX"
     }
 ```
 
@@ -437,5 +492,73 @@ except Exception as e:
         "userId": "XXXXXXX-XXX-XXXXXXXX", 
         "userRole": "ADMIN", 
         "xCloudId": "XXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
+## siren (Model VMB4000-siren)
+```
+    {
+        "arloMobilePlan": false, 
+        "dateCreated": 1528092106796, 
+        "deviceId": "XXXXXXXXXXXXX", 
+        "deviceName": "", 
+        "deviceType": "siren", 
+        "displayOrder": 1, 
+        "lastModified": 1542493434825, 
+        "mediaObjectCount": 0, 
+        "modelId": "VMB4000-siren", 
+        "owner": {
+            "firstName": "", 
+            "lastName": "", 
+            "ownerId": "XXX-XXXXXX"
+        }, 
+        "parentId": "XXXXXXXXXXXXX", 
+        "presignedFullFrameSnapshotUrl": "", 
+        "presignedLastImageUrl": "", 
+        "presignedSnapshotUrl": "", 
+        "state": "provisioned", 
+        "uniqueId": "XXX-XXXXXX_XXXXXXXXXXXXX#X", 
+        "userId": "XXXXXXX-XXX-XXXXXXXX", 
+        "userRole": "ADMIN", 
+        "xCloudId": "XXXXXX-XXXX-XXX-XXXXXXXX"
+    }
+```
+
+## doorbell (Model AAD1001)
+```
+   {
+        "arloMobilePlan":false,
+        "cvrEnabled":false,
+        "dateCreated":1557451416135,
+        "deviceId":"XXXXXXXXXXXXX",
+        "deviceName":"",
+        "deviceType":"doorbell",
+        "displayOrder":2,
+        "interfaceSchemaVer":"1",
+        "interfaceVersion":"i001",
+        "lastImageUploaded":"true",
+        "lastModified":1559598284154,
+        "mediaObjectCount":2,
+        "migrateActivityZone":false,
+        "modelId":"AAD1001",
+        "owner":{
+            "firstName":"",
+            "lastName":"",
+            "ownerId":"XXXXXXXX-XXX-XXXXXXXX"
+        },
+        "parentId":"XXXXXXXXXXXXX",
+        "presignedFullFrameSnapshotUrl":"",
+        "presignedLastImageUrl":"",
+        "presignedSnapshotUrl":"",
+        "properties":{
+            "hwVersion":"1.3",
+            "modelId":"AAD1001",
+            "olsonTimeZone":"Pacific/Auckland"
+        },
+        "state":"provisioned",
+        "uniqueId":"XXXXXXXX-XXX-XXXXXXXX_XXXXXXXXXXXXX",
+        "userId":"XXXXXXXX-XXX-XXXXXXXX",
+        "userRole":"OWNER",
+        "xCloudId":"XXXXXXX-XXXX-XXX-XXXXXXXXX"
     }
 ```
