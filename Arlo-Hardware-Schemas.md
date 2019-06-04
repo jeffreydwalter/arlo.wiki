@@ -239,6 +239,7 @@ except Exception as e:
 ```
 
 ## camera (Model VMC5040) - arlo ultra camera
+```
     {
         "arloMobilePlan":false,
         "cvrEnabled":false,
