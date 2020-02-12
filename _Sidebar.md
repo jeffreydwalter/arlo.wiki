@@ -15,5 +15,6 @@
 * [Recording Videos/Triggering Snapshots](https://github.com/jeffreydwalter/arlo/wiki/Record-Video-and-Triggering-Snapshots)
 * [Streaming Video](https://github.com/jeffreydwalter/arlo/wiki/Streaming-Video)
 * [Subscribe to Motion Events](https://github.com/jeffreydwalter/arlo/wiki/Subscribe-to-Motion-Events)
-* [Taking Full Screen Snapshots](https://github.com/jeffreydwalter/arlo/wiki/Taking-Full-Screen-Snapshots)
+* [Taking Fullscreen Snapshots](https://github.com/jeffreydwalter/arlo/wiki/Taking-Fullscreen-Snapshots)
+* [Timestamping Fullscreen Snapshots](https://github.com/jeffreydwalter/arlo/wiki/Timestamping-Fullscreen-Snapshots)
 * [Toggling Camera On/Off](https://github.com/jeffreydwalter/arlo/wiki/Toggle-Camera-On-or-Off)
