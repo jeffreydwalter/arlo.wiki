@@ -5,7 +5,7 @@ import time
 import wand.image
 import wand.font
 
-# Written by (Thanks!): [apsteinmetz](https://github.com/apsteinmetz)
+# Written by: [apsteinmetz](https://github.com/apsteinmetz) -- Thank you!
 # See: https://github.com/jeffreydwalter/arlo/issues/101
 def time_stamp(filename, text_size=40, position="north_west"):
     # requirements:
