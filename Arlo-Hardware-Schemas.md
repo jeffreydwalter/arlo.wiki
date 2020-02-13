@@ -73,7 +73,7 @@ except Exception as e:
     } 
 ```
 
-## basestation (Model VMB4000)
+## basestation (Model VMB4000 - R3)
 ```
     {
         "arloMobilePlan": false, 
@@ -117,7 +117,50 @@ except Exception as e:
     }
 ```
 
-## basestation (Model VMB5000) - arlo ultra basestation
+## basestation (Model VMB4540)
+```
+{
+    "automationRevision": 1,
+    "certAvailable": true,
+    "connectivity": {
+        "connected": true,
+        "mepStatus": "unknown",
+        "type": "ethernet"
+    },
+    "cvrEnabled": false,
+    "dateCreated": 1572149041979,
+    "deviceId": "XXXXXXXXXXXXX",
+    "deviceName": "",
+    "deviceType": "basestation",
+    "displayOrder": 2,
+    "interfaceSchemaVer": "11",
+    "interfaceVersion": "i000",
+    "lastModified": 1572153234299,
+    "mediaObjectCount": 0,
+    "migrateActivityZone": false,
+    "modelId": "VMB4540",
+    "owner": {
+        "firstName": "",
+        "lastName": "",
+        "ownerId": "XXX-XXXXXXX"
+    },
+    "presignedFullFrameSnapshotUrl": "",
+    "presignedLastImageUrl": "",
+    "presignedSnapshotUrl": "",
+    "properties": {
+        "hwVersion": "VMB4540r2",
+        "modelId": "VMB4540",
+        "olsonTimeZone": "America/Chicago"
+    },
+    "state": "provisioned",
+    "uniqueId": "XXX-XXXXXXX_XXXXXXXXXXXXX",
+    "userId": "XXX-XXXXXXX",
+    "userRole": "OWNER",
+    "xCloudId": "XXXX-XXXX-XXX-XXXXXXXXX"
+}
+```
+
+## basestation (Model VMB5000 - R4) - arlo ultra basestation
 ```
    {  
        "arloMobilePlan":false,
@@ -196,6 +239,46 @@ except Exception as e:
         "userId": "XXX-XXXXXXX", 
         "userRole": "OWNER", 
         "xCloudId": "XXXX-XXX-XXXXXXX"
+    }
+```
+
+## camera (Model VMC4030) - arlo pro camera
+```
+    {
+        "arloMobilePlan": false,
+        "cvrEnabled": false,
+        "dateCreated": 1563068249470,
+        "deviceId": "XXXXXXXXXXXXX",
+        "deviceName": "",
+        "deviceType": "camera",
+        "displayOrder": 1,
+        "firmwareVersion": "1.092.0.23_32920",
+        "interfaceSchemaVer": "3",
+        "interfaceVersion": "i006",
+        "lastImageUploaded": "true",
+        "lastModified": 1563138121326,
+        "mediaObjectCount": 0,
+        "migrateActivityZone": false,
+        "modelId": "VMC4030",
+        "owner": {
+            "firstName": "",
+            "lastName": "",
+            "ownerId": "XXXXXXX-XXX-XXXXXXXX"
+        },
+        "parentId": "XXXXXXXXXXXXX",
+        "presignedFullFrameSnapshotUrl": "",
+        "presignedLastImageUrl": "",
+        "presignedSnapshotUrl": "",
+        "properties": {
+            "hwVersion": "H8",
+            "modelId": "VMC4030",
+            "olsonTimeZone": "America/Chicago"
+        },
+        "state": "provisioned",
+        "uniqueId": "XXXXXXX-XXX-XXXXXXXX_XXXXXXXXXXXXX",
+        "userId": "XXXXXXX-XXX-XXXXXXXX",
+        "userRole": "OWNER",
+        "xCloudId": "XXXXXXXX-XXXX-XXX-XXXXXXXXX"
     }
 ```
 
