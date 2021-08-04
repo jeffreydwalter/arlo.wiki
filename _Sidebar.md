@@ -7,6 +7,7 @@
 * [Releases](https://github.com/jeffreydwalter/arlo/releases)
 * [Latest Release](https://github.com/jeffreydwalter/arlo/releases/latest)
 * [Installation](https://github.com/jeffreydwalter/arlo/wiki/Installation)
+* [Configuring MFA via Gmail](https://github.com/jeffreydwalter/arlo/wiki/Configuring-MFA-via-Gmail)
 
 ### Code Examples
 * [Adjusting Camera Brightness](https://github.com/jeffreydwalter/arlo/wiki/Adjusting-Camera-Brightness-(Live-View))
